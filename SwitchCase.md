@@ -1,6 +1,4 @@
-`
-
-namespace CSharp_Basics
+`namespace CSharp_Basics
 {
     class Program
     {
