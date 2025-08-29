@@ -1,5 +1,5 @@
-📝 Cheat Sheet – System.Console & Variables in C#
-📌 The System.Console Class
+# 📝 Cheat Sheet – System.Console & Variables in C#
+# 📌 The System.Console Class
 
 Namespace: System
 
@@ -9,14 +9,14 @@ Purpose: Provides properties and methods for performing Input/Output operations 
 
 Library: Part of the Base Class Library (BCL).
 
-🔹 Members of Console Class
-void Write(value)
+# 🔹 Members of Console Class
+**## void Write(value)**
 
 Displays a value in the Console window.
 
 Does not move to the next line.
 
-void WriteLine(value)
+# void WriteLine(value)
 
 Displays a value in the Console window.
 
